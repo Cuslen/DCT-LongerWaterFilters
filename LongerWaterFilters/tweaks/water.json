@@ -1,0 +1,23 @@
+{
+  "tweaks": [
+    {
+      // Every water stage (DCTWaterStage and its subclasses: pre-filter, softener,
+      // and whatever else inherits from it). Wear runs from 100 % to 0 %.
+      // Wear is per SERVED MACHINE per minute: 42 machines x 2.5 % = 105 %/min on the pre-filter.
+      // 0.2 = five times as long. Change the number and press Ctrl+F7 in game to try another value.
+      "target": "all:DCTWaterStage",
+      "mul": {
+        "WearPerMachineMinute": 0.2,   // pre-filter 0.025 -> 0.005, softener (salt) 0.01 -> 0.002
+        "WearPerChange": 0.2           // per automatic coolant change: 0.02 -> 0.004, 0.05 -> 0.01
+      }
+    },
+    {
+      // Cooling tower: its "filter" is the fill pack (FillPack). Lifetime in minutes at full load,
+      // hard (untreated) water wears it 3x faster. Five times as long, like the stages above.
+      "target": "all:DCTCoolingTower",
+      "mul": {
+        "FillPackFullLoadMinutes": 5   // 45 -> 225 min at full load
+      }
+    }
+  ]
+}
