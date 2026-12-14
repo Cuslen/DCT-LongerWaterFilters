@@ -5,6 +5,8 @@ pre-filter cartridges, softener salt, reverse osmosis and the cooling tower fill
 
 *Unofficial community mod. Not made, endorsed or supported by the developer of DataCenter Tycoon.*
 
+**Download:** [Nexus Mods](https://www.nexusmods.com/datacentertycoon/mods/11) or the zip under [Releases](../../releases).
+
 ## Why filters run out so fast
 
 Wear runs from 100 % to 0 % and is counted **per served machine per minute**. With 42 machines the pre-filter
