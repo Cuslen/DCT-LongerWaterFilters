@@ -1,32 +1,10 @@
 # Longer Water Filters (x5)
 
-Water stages wear five times slower. Filter cartridges and softener salt last five times as long.
+Pre-filter, softener salt, reverse osmosis and the cooling tower fill pack last five times as long.
 
-Wear runs from 100 % to 0 % and is counted **per served machine per minute**, which is why big
-datacenters eat filters so fast (42 machines x 2.5 % = 105 % per minute on the pre-filter).
+- Game 1.0.3 or newer: choose the mod when you start a game, or click the puzzle icon next to a save.
+- Values: `tweaks/water.json`. Wear x0.2, minimum lifetime of consumables 8 -> 40 min, fill pack 45 -> 225 min.
+- Achievements are off in saves with this mod. Co-op: host only, not tested.
 
-| Setting (`all:DCTWaterStage`) | Pre-filter | Softener (salt) | With mod |
-|---|---|---|---|
-| `WearPerMachineMinute` | 0.025 | 0.01 | x0.2 |
-| `WearPerChange` (per automatic coolant change) | 0.02 | 0.05 | x0.2 |
-
-The reverse osmosis stage (0.0167 -> 0.0033 per machine minute) is covered too, it is a `DCTWaterStage` as well.
-
-The cooling tower works differently: its fill pack (`FillPack`) has a lifetime in minutes.
-
-| Setting (`all:DCTCoolingTower`) | Default | With mod |
-|---|---|---|
-| `FillPackFullLoadMinutes` | 45 min at full load | 225 min |
-| `HardWaterWearFactor` (untouched) | 3 (hard water wears 3x faster) | 3 |
-
-**Status:** Values read and the stage tweaks verified in game (12/2026). Cooling tower tweak added afterwards.
-
-**Multiplayer:** Single player and co-op host only.
-
-## Install
-
-Requires [DCT ModKit](https://github.com/MajinBarx/DCTModKit) v0.1.0 or newer.
-Put the folder into `DataCenter Tycoon\DCTMods\` so that `DCTMods\LongerWaterFilters\mod.json` exists,
-then restart the game. Change the factor in `tweaks\water.json` and press Ctrl+F7 to try other values.
-
-Remove the folder, or add `-LongerWaterFilters` to `DCTMods\load_order.txt`, to turn the mod off.
+Unofficial community mod by Cuslen, made with Claude Code. MIT license.
+Source and details: https://github.com/Cuslen/DCT-LongerWaterFilters

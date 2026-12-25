@@ -1,9 +1,14 @@
 {
   "id": "LongerWaterFilters",
   "name": "Longer Water Filters (x5)",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "author": "Cuslen",
-  "description": "Water stages wear 5x slower: filter cartridges (pre-filter, cooling tower, osmosis) and softener salt last five times as long.",
+  "description": "Water stages wear 5x slower: filter cartridges (pre-filter, cooling tower, osmosis) and softener salt last about five times as long.",
+  "descriptions": {
+    "de": "Wasserstufen verschleißen 5x langsamer: Filterkartuschen (Vorfilter, Kühlturm, Umkehrosmose) und Salz im Enthärter halten etwa fünfmal so lange."
+  },
+  "game_version": "1.0.3",
   "min_modkit": "0.1.0",
+  "gameplay": true,
   "multiplayer": "host_only"
 }
