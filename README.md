@@ -7,6 +7,8 @@ pre-filter cartridges, softener salt, reverse osmosis and the cooling tower fill
 
 **Download:** [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863099041) (easiest), [Nexus Mods](https://www.nexusmods.com/datacentertycoon/mods/11) or the zip under [Releases](../../releases).
 
+**More from me:** [Bigger Drone Hub](https://github.com/Cuslen/DCT-BiggerDroneHub), one drone hub for the whole map.
+
 ## Why filters run out so fast
 
 Wear runs from 100 % to 0 % and is counted **per served machine per minute**. With 42 machines the pre-filter
